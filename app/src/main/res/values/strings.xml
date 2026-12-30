@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Router Pulse</string>
+    <string name="router_model_badge">Multi-Router · GS3101 Native</string>
+    <string name="default_router_url">http://192.168.100.1</string>
+    <string name="default_username">admin</string>
+    <string name="login_subtitle">Native controls for GS3101 XPON routers, plus Smart Web Admin and safe adapter requests for other models.</string>
+    <string name="save_password_label">Save password encrypted (Keystore)</string>
+    <string name="sign_in">Connect to Router</string>
+    <string name="signing_in">Authenticating...</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_wifi">WiFi 2.4G</string>
+    <string name="nav_more">More</string>
+    <string name="no_restart_notice">Device restart/reboot controls are intentionally excluded from this app.</string>
+</resources>
